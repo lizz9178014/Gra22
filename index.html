@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>식물 타이쿤 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="main-screen" class="screen active">
+            <div id="money-display">0원</div>
+            <button id="sell-button">아이템 팔기</button>
+            <button id="mart-button">마트 가기</button>
+            <button id="jackpot-button">한탕 하기</button>
+            <button id="home-left-arrow">←</button>
+            <button id="home-right-arrow">→</button>
+            <div id="item-in-hand"></div>
+            <div id="action-buttons"></div>
+            <div id="plant-status" class="hidden">
+                <div id="plant-event">이벤트: 없음</div>
+                <div id="plant-growth">성장 단계: 0/0</div>
+                <div id="plant-patience">남은 인내심: 0초</div>
+            </div>
+            <div id="game-result" class="hidden">
+                <div id="result-message"></div>
+                <button id="restart-button">회귀</button>
+            </div>
+            <div id="mini-game-container" class="hidden">
+                <div id="mini-game-header">
+                    <button id="mini-game-exit">나가기</button>
+                </div>
+                <div id="mini-game-content"></div>
+            </div>
+        </div>
+
+        <div id="mart-screen" class="screen">
+            <div id="mart-money-display">0원</div>
+            <div id="mart-container">
+                <div id="mart-item-display">위의 뇽ㅇ을
+                    <!-- 마트 아이템 정보가 여기에 표시됩니다 -->
+                </div>
+                <button id="mart-left-arrow">←</button>
+                <button id="mart-right-arrow">→</button>
+                <button id="mart-buy-button">구매하기</button>
+                <button id="mart-exit-button">나가기</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
